@@ -1,0 +1,76 @@
+{
+  "gateway": {
+    "auth": {
+      "mode": "token",
+      "token": "8400f8b02febe25c52be599d31217d5dbee07dd49cb23fc9"
+    },
+    "mode": "local",
+    "port": 18789,
+    "bind": "custom",
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "customBindHost": "127.0.0.1"
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.4.15",
+    "lastTouchedAt": "2026-04-17T20:47:38.837Z"
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "/home/openclaw/.openclaw/workspace-main",
+      "models": {
+        "claude-cli/claude-sonnet-4-6": {},
+        "claude-cli/claude-sonnet-4-5": {},
+        "claude-cli/claude-haiku-4-5": {}
+      },
+      "model": {
+        "primary": "claude-cli/claude-sonnet-4-5",
+        "fallbacks": [
+          "claude-cli/claude-sonnet-4-6",
+          "claude-cli/claude-opus-4-6",
+          "claude-cli/claude-opus-4-5",
+          "claude-cli/claude-sonnet-4-5",
+          "claude-cli/claude-haiku-4-5"
+        ]
+      }
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-04-17T20:47:38.687Z",
+    "lastRunVersion": "2026.4.15",
+    "lastRunCommand": "configure",
+    "lastRunMode": "local"
+  },
+  "auth": {
+    "profiles": {
+      "anthropic:claude-cli": {
+        "provider": "claude-cli",
+        "mode": "oauth"
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "anthropic": {
+        "enabled": true
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "groups": {
+        "*": {
+          "requireMention": true
+        }
+      },
+      "botToken": "8761751112:AAGKiAp8ASIXu1bBY10hwOjN1S-Qq3KANd4",
+      "dmPolicy": "allowlist",
+      "allowFrom": [
+        "1010971710"
+      ]
+    }
+  }
+}

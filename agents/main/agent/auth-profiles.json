@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "profiles": {
+    "anthropic:claude-cli": {
+      "type": "oauth",
+      "provider": "claude-cli",
+      "access": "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",
+      "refresh": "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",
+      "expires": 1776487100402
+    }
+  }
+}
