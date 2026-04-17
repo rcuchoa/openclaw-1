@@ -1,6 +1,6 @@
 {
-  "1e80d826-3d59-4ec9-92d0-604ba3252fc2": {
-    "requestId": "1e80d826-3d59-4ec9-92d0-604ba3252fc2",
+  "dcdb431f-76ac-4e14-baec-1dc61dc46af7": {
+    "requestId": "dcdb431f-76ac-4e14-baec-1dc61dc46af7",
     "deviceId": "7daa4e571582c4cfcc9897fd2f47c99623d5fb4cca6c3e2eb29d873479da217d",
     "publicKey": "jmqSDOjWpizP4GkP9Dv1TLHAtal1LnzFSvxiDW0uvOA",
     "displayName": "Telegram Native Approvals (default)",
@@ -16,6 +16,6 @@
     ],
     "silent": false,
     "isRepair": true,
-    "ts": 1776463354899
+    "ts": 1776463655730
   }
 }
